@@ -54,7 +54,6 @@ h1 {
     display: block;
     margin: auto;
     margin-bottom: -100px;
-    margin-top: 70px;
 }
 
 a{
@@ -70,7 +69,7 @@ a:hover {
 }
 
 footer {
-    background-color: #000000;
+    background-color: #b99212;
     padding: 5px;
 }
 
